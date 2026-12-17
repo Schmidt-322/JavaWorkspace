@@ -1,3 +1,4 @@
+package com.example;
 import java.util.*;
 
 public class KeyTrap 
@@ -19,10 +20,4 @@ public class KeyTrap
         }
     }
 
-    public static void main(String[] args) 
-    {
-        Set<Point> set = new HashSet<>();
-        set.add(new Point(1, 2));
-        System.out.println(set.contains(new Point(1, 2))); // false
-    }
 }
